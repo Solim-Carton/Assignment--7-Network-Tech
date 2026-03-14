@@ -19,7 +19,7 @@ for (let i = 0; i < favoriteFoods.length; i++) {
 // "My #2 favorite food is Sushi"
 // ...etc.
 for (let i = 0; i < favoriteFoods.length; i++) {
-  console.log("My # " +(i+1) + "favorite food is "+ favoriteFoods[i]);
+  console.log("My #" +(i+1) + " favorite food is "+ favoriteFoods[i]);
 }
 
 
@@ -97,7 +97,18 @@ console.log(shortfoodnames);
 console.log(longfoodnames);
 
 // "There are more long-named foods." OR "There are more short-named foods."
-
+console.log("There are more long names.")
 
 // 10. STRETCH: Find the longest food name and print:
+let longestname = "";
+for (let i = 0; i < longfoodnames.length; i++) {
+  if (longfoodnames[i].length > longestname.length){
+    longestname = longfoodnames[i]
+  }
+}
+console.log(longestname)
+
+  
+
 // "The longest food name in the list is ______ with ___ characters."
+console.log("The longest food name in the list is " + longestname + "with " +  longestname.length +" charcters.")
